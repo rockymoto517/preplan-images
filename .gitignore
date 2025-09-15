@@ -1,0 +1,5 @@
+# Build artifacts
+img-gen-win/build/
+img-gen-win/dist/
+img-gen-win/.venv/
+img-gen-win/image_to_data.spec
