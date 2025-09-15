@@ -2,7 +2,7 @@
 Copy the `Preplanning Images` folder to your `mods/` folder to install the mod.
 
 ## Adding custom images
-Either download the `img-gen-win` zip from releases or build it from source.
+Either download the `img-gen-win` zip from [releases](https://github.com/rockymoto517/preplan-images/releases) or build it from source.
 
 1. Convert your image to jpg if required.
 2. Drag and drop it onto the executable.
